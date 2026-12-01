@@ -1,0 +1,83 @@
+% =====================================================================
+%  Back cover — Moon Slice
+%  Typeset standalone at the 6 x 9 in trim, full bleed.
+%  Vertical positions are measured in inches from the foot of the page.
+%  The plate beneath is minimalist geometric: the circle and its slice,
+%  the three lists set out along a chord, and the three instruments by
+%  force of law.
+% =====================================================================
+\documentclass{article}
+\usepackage[paperwidth=6in,paperheight=9in,margin=0pt]{geometry}
+\usepackage{fontspec}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{microtype}
+
+\setmainfont[
+  UprightFont={Outfit Regular}, BoldFont={Outfit Bold},
+  ItalicFont={Outfit Regular}, ItalicFeatures={FakeSlant=0.20},
+  BoldItalicFont={Outfit Bold}, BoldItalicFeatures={FakeSlant=0.20},
+  Ligatures={TeX}]{Outfit}
+\setsansfont[
+  UprightFont={Outfit Regular}, BoldFont={Outfit Bold},
+  ItalicFont={Outfit Regular}, ItalicFeatures={FakeSlant=0.20},
+  BoldItalicFont={Outfit Bold}, BoldItalicFeatures={FakeSlant=0.20},
+  Ligatures={TeX}]{Outfit}
+\setmonofont[
+  UprightFont={DejaVu Sans Mono}, BoldFont={DejaVu Sans Mono Bold},
+  Ligatures={TeX}]{DejaVu Sans Mono}
+
+\definecolor{ground}{HTML}{0C1016}
+
+% ---- Standing identity, shared with the book and the front cover --------
+\input{identity.tex}
+\definecolor{ink}{HTML}{E6EBEF}
+\definecolor{inkdim}{HTML}{8B9BA7}
+\definecolor{accent}{HTML}{E0A458}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+\begin{document}
+\begin{tikzpicture}[remember picture,overlay]
+  % ---- the plate, full bleed ---------------------------------------------
+  \node[anchor=south west,inner sep=0] at (current page.south west)
+    {\includegraphics[width=\paperwidth,height=\paperheight]{../figures/cover_back_art.png}};
+
+  % ---- the blurb -----------------------------------------------------------
+  \node[anchor=south west,inner sep=0,text=accent,text width=4.55in,align=left] at ([xshift=0.62in,yshift=3.02in]current page.south west)
+    {\fontsize{7.2}{8.6}\selectfont\sffamily
+     \addfontfeatures{LetterSpace=20}\MakeUppercase{Who gets paid?}};
+
+  \node[anchor=south west,inner sep=0,text=ink,text width=4.62in,align=left] at ([xshift=0.62in,yshift=1.02in]current page.south west)
+    {\fontsize{9.0}{12.4}\selectfont\sffamily
+     The lunar resource economy is a government procurement market: every
+     large dollar in it is a contract with an agency, and nobody yet buys
+     lunar water or oxygen commercially. So the question of who benefits is
+     not a question about prices. It is a question about contracts,
+     coalitions and the rules of allocation.\par
+     \vspace{5pt}
+     The instrument that says what the owner wrote it for --- the Moon
+     Agreement's Article 11, with its equitable sharing and its special
+     consideration for developing countries --- is the one the three states
+     that will be on the Moon have not signed. This book takes the treaty
+     texts, the contract values, the agency figures and the ITU's own
+     allocation of the Moon's radio spectrum, and works out what the
+     evidence supports, what it does not, and where a smaller nation can
+     still get in.};
+
+  \fill[accent] ([xshift=0.62in,yshift=0.74in]current page.south west)
+         rectangle ([xshift=1.20in,yshift=0.755in]current page.south west);
+
+  \node[anchor=south west,inner sep=0,text=ink] at ([xshift=0.62in,yshift=0.40in]current page.south west)
+    {\fontsize{10.2}{12.2}\selectfont\sffamily\bfseries GERALD ENRIQUE NELSON MC KENZIE};
+
+  \node[anchor=south east,inner sep=0,text=inkdim,text width=2.0in,align=right] at ([xshift=-0.62in,yshift=0.40in]current page.south east)
+    {\fontsize{7.4}{10.2}\selectfont\sffamily
+     \bookImprint\\
+     \bookEdition\\
+     DOI \bookDOI};
+\end{tikzpicture}
+\null
+\end{document}

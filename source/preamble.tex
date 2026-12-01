@@ -1,12 +1,12 @@
 % =====================================================================
-%  The RootSmith Handbook — preamble
+%  Moon Slice — preamble
 %  Identity, type system and page furniture.
 %  Every field here is fixed by the owner except \bookDOI, which is
 %  per-book and lives in exactly one place so it can be swapped in
 %  a single edit.
 %
 %  The source repository for this book is published at
-%  github.com/lordxmen2k/The-RootSmith-Handbook,
+%  github.com/lordxmen2k/Moon-Slice,
 %  supplied by the owner for this title.
 %  Typeset with XeLaTeX.
 % =====================================================================
@@ -158,9 +158,12 @@
 \usepackage{tocloft}
 \usepackage{pdfpages}
 \usepackage{eso-pic}
-% Long file paths are quoted from the submission and are far wider than a
-% 6 x 9 measure; \path breaks them at slashes instead of running off.
-\usepackage{url}
+% Long file paths are quoted from the sources and are far wider than a
+% 6 x 9 measure. The url package in this installation does not break its
+% own URLs at all: a 170-character NASA path came out as a single
+% overfull box 642 pt wider than the measure. xurl is a drop-in
+% replacement that breaks them, and it is what is loaded here.
+\usepackage{xurl}
 \urlstyle{tt}
 \usepackage{seqsplit}
 % Long Lean identifiers have no break opportunity of their own.
@@ -399,10 +402,10 @@
 
 % ---- Hyperref setup -----------------------------------------------------
 \hypersetup{
-  pdftitle={Keeping It Safe in the Age of AI: Cryptography After the 2026 Records Field},
+  pdftitle={Moon Slice: The Arithmetic of Lunar Resources and Who Gets Paid},
   pdfauthor={Gerald Enrique Nelson Mc Kenzie},
-  pdfsubject={Five clocks run against an organisation's keys, and the quantum clock is the slowest of them: the 2026 records field, the cryptanalytic clock, the census of deployed cryptography, and a plan that is priced} ,
-  pdfkeywords={post-quantum cryptography; ML-KEM; ML-DSA; SLH-DSA; X25519; hybrid key exchange; trust anchor; certificate authority; self-hosted security; reference monitor; AI agent security; prompt injection; key custody; PKCS\#11; hardware security module; certificate transparency; audit log; RFC 10024; FIPS 203; FIPS 204; FIPS 205},
+  pdfsubject={The lunar resource economy is a government procurement market, and the instrument that says who shares the proceeds is the one the three states that will be on the Moon have not signed} ,
+  pdfkeywords={Moon; lunar resources; space resources; resource extraction; Artemis Accords; Moon Agreement; Outer Space Treaty; Benefits Declaration; COPUOS; Working Group on Legal Aspects of Space Resource Activities; ITU; Radio Regulations; Resolution 680; WRC-27; geostationary orbit; equitable access; helium-3; ISRU; lunar economy; international space law; Artemis IV; Gateway},
   pdfcreator={Tico Internet LLC},
   colorlinks=true,
   linkcolor=accent, citecolor=accent, urlcolor=accent,

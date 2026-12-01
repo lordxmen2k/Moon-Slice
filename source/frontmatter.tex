@@ -1,0 +1,336 @@
+% =====================================================================
+%  Moon Slice: The Arithmetic of Lunar Resources and Who Gets Paid
+%  Front matter: half-title, title page, copyright, public content
+%  notice, dedication, epigraph, contents, figures, tables, preface,
+%  how to use.
+% =====================================================================
+
+% ---- Half-title ---------------------------------------------------------
+\pagestyle{plain}
+\clearpage
+\thispagestyle{empty}
+\vspace*{1.15in}
+{\sffamily\fontsize{22}{26}\selectfont\color{txt}\bookTitle\par}
+\vspace{10pt}
+{\sffamily\fontsize{11}{14}\selectfont\color{txtdim}\bookSubtitle\par}
+\vfill
+{\sffamily\small\color{txtdim}\bookAuthor\par}
+\vspace{6pt}
+{\sffamily\small\color{txtdim}\bookImprint\par}
+\clearpage
+
+% ---- Title page ---------------------------------------------------------
+\clearpage
+\thispagestyle{empty}
+\vspace*{0.62in}
+{\sffamily\fontsize{26}{30}\selectfont\bfseries\color{txt}\bookTitle\par}
+\vspace{12pt}
+{\sffamily\fontsize{12}{16}\selectfont\color{accent}\bookSubtitle\par}
+\vspace{22pt}
+\noindent{\color{accent}\rule{\textwidth}{1.8pt}}\par
+\vspace{18pt}
+{\sffamily\large\color{txt}\bookAuthor\par}
+\vspace{6pt}
+{\sffamily\small\color{accent}On who gets paid, and on the instrument that
+was written for exactly that question\par}
+\vspace{8pt}
+{\sffamily\color{txtdim}\bookImprint, publisher\par}
+\vspace{4pt}
+{\sffamily\color{txtdim}\bookEdition\par}
+\vspace{18pt}
+{\sffamily\small\color{txtdim}
+Facts current as of \bookFactsDate.\par}
+\vfill
+\clearpage
+
+% ---- Copyright page -----------------------------------------------------
+\clearpage
+\thispagestyle{plain}
+\noindent{\sffamily\bfseries\color{txt}\bookTitle}\par
+\noindent{\sffamily\small\color{txtdim}\bookSubtitle}\par
+\vspace{14pt}
+\noindent\rule{\textwidth}{0.4pt}\par
+\vspace{14pt}
+\noindent{\color{txtdim}
+Copyright \textcopyright\ \bookCopyright\ \bookAuthor. All rights reserved.\par}
+\vspace{10pt}
+\noindent{\color{txtdim}
+\bookImprint, publisher.\par}
+\vspace{4pt}
+\noindent{\color{txtdim}
+Edition: \bookEdition.\par}
+\vspace{10pt}
+\noindent{\color{txtdim}
+Subject headings: Space law; Space resources; Moon -- Surface; Lunar mining;
+Artemis program; International Lunar Research Station; Outer Space Treaty;
+Moon Agreement; Artemis Accords; Benefit sharing; International
+Telecommunication Union -- Radio Regulations; Intergovernmental cooperation.\par}
+\vspace{10pt}
+\noindent{\color{txtdim}
+Licence. This work is published under the Apache License, Version 2.0. The complete
+licence text is available at apache.org/licenses/LICENSE-2.0. The book may be copied,
+modified and redistributed, including for commercial purposes, provided that this
+notice and the attribution required by the licence are retained.\par}
+\vspace{10pt}
+\noindent{\color{txtdim}
+DOI: \bookDOI.\par}
+\vspace{10pt}
+\noindent{\color{txtdim}
+ISBN: 978-1-0000-0000-0 (placeholder; to be assigned on publication).\par}
+\vspace{10pt}
+\noindent{\color{txtdim}
+Source code. The sources of this book, the build scripts, the research
+ledger, the primary documents and the scripts that compute every figure
+are published at\par
+\vspace{2pt}
+\noindent{\footnotesize\texttt{\bookRepository}}\par}
+\vspace{10pt}
+\noindent{\color{txtdim}
+Attribution. This book reports on the work of others, and the reporting is the
+work. The treaty texts are the United Nations', in the United Nations Treaty
+Series and in the General Assembly resolutions. The signatory lists are the
+United States Department of State's and NASA's. The programme and contract
+figures are NASA's, in its \emph{Ignition} fact sheet of 24 March 2026 and in
+the interim memorandum ML-26-002 of its Office of Inspector General of 24 June
+2026. The spectrum material is the International Telecommunication Union's, in
+Resolution 680 (WRC-23) and in the draft resolution submitted to the 2026
+Plenipotentiary Conference. The legal survey of national space laws is Meer
+Shais Ali's, published by the McGill Institute of Air \& Space Law. The helium-3
+figures are Bluefors's and Interlune's own. This book reads that work,
+reproduces what it can reproduce, and reports what it establishes and what it
+does not.\par}
+\vspace{10pt}
+\noindent{\color{txtdim}
+Disclaimer. This book is about law, contracts and arithmetic. It is not legal
+advice, and it is not a policy proposal that any government has adopted. The
+statements about the law are the statements of the instruments themselves; the
+assessment that accompanies them is the author's, and is marked as such where it
+appears.\par}
+\vspace{10pt}
+\noindent{\color{txtdim}
+A note on the date. The facts in this book are current as of \bookFactsDate.
+That date is not incidental. The 2026 Plenipotentiary Conference of the
+International Telecommunication Union is in session, and the draft resolution
+on lunar spectrum this book discusses was renumbered with a new co-sponsor
+within weeks of being filed. The intermediate ministerial meeting of the
+European Space Agency that this book cites as an imminent decision point is
+scheduled for 15 December 2026. A book about who gets paid on the Moon that was
+written a month earlier would be a different book.\par}
+\vspace{10pt}
+\noindent{\color{txtdim}
+Facts current as of \bookFactsDate. Statements that are likely to change --- the
+signatory counts, the treaty party lists, the programme schedules, the contract
+values, the membership of the lunar coalitions --- are date-stamped where they
+appear. Nothing in this book should be read as a statement about events after
+that date.\par}
+\vspace{8pt}
+\noindent{\color{accent}\rule{\textwidth}{0.4pt}}\par
+\vspace{8pt}
+\clearpage
+
+% ---- Public content notice ---------------------------------------------
+\clearpage
+\thispagestyle{empty}
+\begin{notice}{Public content notice}
+This book is about lunar resources, the law that governs them, and the money
+that flows to the countries that can reach the Moon. It is published in full,
+in public, and in the open.
+
+Every fact in it comes from a public source: a treaty text published by the
+United Nations, a conference resolution published by the International
+Telecommunication Union, an agency fact sheet or an inspector-general
+memorandum published by NASA, a company press release published by the company
+itself, or a study published by a university institute. Nothing here is
+classified, restricted, or derived from any non-public material.
+
+The subject is dual-use in the ordinary sense of the word. Lunar extraction
+technology, launch capability and communications standards have obvious
+applications in the defence and intelligence fields, and a reader should
+assume that competent agencies are reading this material. That is the point of
+publishing it.
+
+Three things a reader should know before starting. First, the central legal
+instrument this book discusses, the Artemis Accords, is not a treaty; it is a
+non-binding set of political commitments, and the book says so wherever it
+matters. Second, the largest lunar programme now under way is a
+\emph{government procurement programme}, not a market, and the book does not
+pretend otherwise. Third, the arithmetic in the last part of this book is a
+test of candidate instruments, not a recommendation that any of them be
+adopted; the book states what each one would require and who would have to
+agree to it.
+\end{notice}
+\clearpage
+
+% ---- Dedication ---------------------------------------------------------
+\clearpage
+\thispagestyle{empty}
+\vspace*{1.6in}
+{\sffamily\large\color{txtdim}
+For the engineers who counted the litres,\par}
+\vspace{6pt}
+{\sffamily\large\color{txtdim}
+and for the delegates who counted the votes.\par}
+\clearpage
+
+% ---- Epigraph ------------------------------------------------------------
+\clearpage
+\thispagestyle{empty}
+\vspace*{1.25in}
+{\sffamily\itshape\fontsize{12}{17}\selectfont\color{txtdim}
+``The moon and its natural resources are the common heritage of mankind,
+which finds its expression in the provisions of this Agreement, in particular
+in paragraph 5 of this article.''\par}
+\vspace{14pt}
+{\sffamily\small\color{txtdim}
+--- Agreement Governing the Activities of States on the Moon and Other
+Celestial Bodies, Article 11(1), adopted 5 December 1979.\par}
+\vspace{30pt}
+{\sffamily\small\color{txtdim}
+Seventeen States are bound by that sentence. Three of them will land people on
+the Moon. This book is about the distance between those two numbers.\par}
+\clearpage
+
+% ---- Contents -----------------------------------------------------------
+\clearpage
+\thispagestyle{plain}
+\tableofcontents
+\clearpage
+
+% ---- List of figures ----------------------------------------------------
+\clearpage
+\thispagestyle{plain}
+\listoffigures
+\clearpage
+
+% ---- List of tables -----------------------------------------------------
+\clearpage
+\thispagestyle{plain}
+\listoftables
+\clearpage
+
+% ---- Preface ------------------------------------------------------------
+\chapter*{Preface}
+\addcontentsline{toc}{chapter}{Preface}
+\markboth{Preface}{Preface}
+
+On 27 February 2026, NASA did something that had not happened in the Artemis
+programme in its entire life: it added a mission. Artemis III, which had been
+the crewed lunar landing for years, was redesignated as a fourteen-day flight
+in low Earth orbit to dock with test versions of two private landers. Artemis
+IV became the landing. The reason was not scientific and it was not
+geopolitical, and the agency's own architecture deck says so in a single
+sentence: the new plan "creates a more credible and repeatable plan."
+
+Seven weeks later, on 24 March 2026, at an event the agency called
+\emph{Ignition}, NASA announced that it would pause Gateway in its current
+form and build a Moon Base on the surface instead. The fact sheet for that
+event sets out three phases, a spending envelope of about \$20 billion over
+seven years, and a target of up to thirty robotic landings beginning in 2027.
+
+Three months after that, on 24 June 2026, the Office of Inspector General
+published a memorandum on what the pause had cost: four Artemis systems whose
+combined contract values had gone from nearly \$2.8 billion to \$5.9 billion
+while their delivery dates slipped by up to seven years.
+
+And somewhere in the middle of all of this, a Seattle company called Interlune
+announced that it had signed nearly \$500 million in legally binding
+agreements to sell helium-3 mined on the Moon --- to a Finnish dilution
+refrigerator maker, to a Colorado quantum company, and to the United States
+Department of Energy.
+
+\begin{quote}
+\textbf{The question this book asks.} Who gets paid?
+\end{quote}
+
+It is a narrower question than it sounds, and a harder one. The familiar
+framing is moral: the Moon belongs to everyone, so everybody should benefit.
+That framing is true, it is old, and it has produced no mechanism in
+forty-seven years. The framing this book uses instead is arithmetic: the lunar
+economy is currently a government procurement market, every large dollar in it
+is a contract with an agency, and nobody yet buys lunar water or oxygen
+commercially. So the question of who benefits is not a question about prices.
+It is a question about contracts, coalitions, and the rules of allocation.
+
+\begin{quote}
+\textbf{The finding.} The instrument that says what the owner of this book
+wrote it for --- the Moon Agreement's Article 11, with its "equitable sharing
+by all States Parties in the benefits" and its special consideration for
+developing countries --- is the one the three states that will be on the Moon
+have not signed. Seventeen States are bound by it. The United States, Russia
+and China are not among them.
+\end{quote}
+
+This book takes that finding apart and shows the reader where it comes from.
+It reads the treaty texts in the original rather than through summaries. It
+reads NASA's own fact sheets and its inspector general's memorandum, and takes
+the difference between a contract value and a budget line seriously enough to
+keep them apart. It reads the International Telecommunication Union's
+Resolution 680 and the draft resolution now before the 2026 Plenipotentiary
+Conference, and it reports what that draft actually says, including the fact
+that it was de-posted and renumbered with a new co-sponsor before the
+conference met.
+
+Three things this book will not do, stated here so that a reader can hold it to
+them.
+
+\textbf{It will not use a forecast as evidence.} Market-research houses
+publish projections for the size of the lunar economy, and this book names
+them and labels them as projections, and then does not rely on them for
+anything. Every number that carries an argument in this book is a contract
+value, a budget line, a treaty party count, or a figure printed in an agency
+document. The book says which, each time.
+
+\textbf{It will not smooth over a disagreement.} The International Lunar
+Research Station has three different membership counts on the record, from
+three different official sources, and they do not reconcile. The United States
+Department of State's own signatory page still shows seventy-seven signatories
+while NASA's release two days earlier records the seventy-eighth. The book
+prints these, and says that they do not agree, rather than picking the most
+convenient number.
+
+\textbf{It will not present a formula as fair by assertion.} A formula for
+sharing lunar proceeds is easy to write and hard to make binding. The last
+part of this book therefore tests each candidate mechanism against the same
+three questions: does it have a forum, does it have a formula, and does it
+have an enforcement path. Two of the three candidates fail at least one of
+them, and the book says which and why, including on the one route that is
+already working.
+
+% ---- How to Use This Book ------------------------------------------------
+\chapter*{How to Use This Book}
+\addcontentsline{toc}{chapter}{How to Use This Book}
+\markboth{How to Use This Book}{How to Use This Book}
+
+\begin{description}[style=nextline,leftmargin=0pt,labelwidth=0pt,
+  labelsep=0pt,font=\sffamily\bfseries\small,itemsep=6pt]
+
+\item[\textbf{If you have ninety minutes.}]
+Chapter~\ref{ch:market} and Chapter~\ref{ch:thesis}. The first is the
+arithmetic; the second is the finding. Read them and you will know what kind
+of market this is and what kind of law it is missing.
+
+\item[\textbf{If you are a lawyer in this field.}]
+Part~III and Part~IV. The treaties, read in the original; the working group
+that is drafting principles nobody has agreed; and the one precedent in which
+the United Nations actually allocated a scarce orbital resource by formula and
+then had to decide what to do when the formula ran out.
+
+\item[\textbf{If you are from a country without a launch vehicle.}]
+Part~V, and Chapter~\ref{ch:routes} in particular. What is actually on the
+table for you now, without a treaty that does not exist, and what it would cost
+you to be in the room when the rules are written.
+
+\item[\textbf{If you are an engineer or a programme manager.}]
+Part~I. What the Moon has that anyone is actually paying for, the one
+transaction that is real, and the arithmetic of the landing cadence that the
+demand depends on.
+
+\item[\textbf{If you are a policy person.}]
+Chapter~\ref{ch:instrument} and Chapter~\ref{ch:agree}. The mechanism, tested;
+and the list of who would have to sign what, before when.
+
+\item[\textbf{If you are here for the helium-3 story.}]
+Chapter~\ref{ch:helium}. It is the most concrete thing in this book: a
+contracted price, a delivery schedule, a buyer that has told you what it is
+for, and a counterparty that has not yet landed on the Moon.
+\end{description}
