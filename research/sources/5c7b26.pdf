@@ -1,0 +1,854 @@
+
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+
+<head><meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="dc.description" content="This is the United Nations Treaty Collection homepage. Here you will find related information and links." /><meta name="dc.title" content="United Nations Treaty Collection" /><meta name="dc.subject" content="UN, United Nations, UN Treaties, Treaties" /><meta name="keywords" content="treaty law, international law, registration and publication of treaties, treaty, agreements, signatures, capacity building, UN training, UNITAR, UN treaties" /><meta name="description" content="This is the United Nations Treaty Collection homepage. Here you will find related information and links." /><meta name="dc.language" content="EN" /><meta name="dc.description" content="Ceci est la page d&#39;accueil de la Collection des traités des Nations Unies." /><meta name="dc.title" content="Collection des traités des Nations Unies" /><meta name="dc.subject" content="ONU, Nations Unies, Traités des Nations Unies, Traités" /><meta name="keywords" content="droit des traités, enregistrement et publication des traités, conventions internationales, ratifications, signatures, accords, UNITAR" /><meta name="description" content="Ceci est la page d&#39;accueil de la Collection des traités des Nations Unies." /><meta name="dc.language" content="FR" /><title>
+	UNTC
+</title>
+
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-TLLHMXN');</script>
+    <!-- End Google Tag Manager -->
+
+	<link rel="stylesheet" href="../css/bootstrap-5.3.0.min.css" type="text/css" /><link rel="stylesheet" href="../css/styles.css" type="text/css" /><link rel="stylesheet" href="../css/scrollbar.css" type="text/css" /><link rel="stylesheet" href="../css/font-awesome.css" type="text/css" />
+    
+    <script src="../js/jquery-3.7.0.min.js" type="text/javascript"></script>
+    <script src="../js/bootstrap-5.3.0.bundle.min.js" type="text/javascript"></script>
+    
+    
+    <link href="../Css/bootstrap-datetimepicker.css" rel="stylesheet" />
+    <link rel="stylesheet" href="../Css/jquery-ui-1.13.2.min.css"/>
+    
+
+    
+    
+    <script src="../Js/jquery-ui-1.13.2.min.js" type="text/javascript"></script>  
+
+    <script src="../Js/moment-with-locales.js" type="text/javascript"></script>
+    <script src="../Js/bootstrap-datetimepicker.js" type="text/javascript"></script>
+    <script src="../Js/scw.js" type="text/javascript"></script>
+    <script src="../Js/Tsips.js" type="text/javascript"></script>
+    <script src="../Js/Common.js" type="text/javascript"></script>
+    <script src="../Js/dropdown_menu_hack.js" type="text/javascript"></script>
+    <script src="../Js/jsPopup.js" type="text/javascript"></script>   
+     
+  
+    <script type="text/javascript">         
+        window.onload = ConfirmExit;
+        function ConfirmExit() {
+
+            var getSessionValue = $('#sessionInput').val();
+            if (getSessionValue == null || getSessionValue == '') {
+                return true;
+            }
+            //$(function () {
+            //    $('#dialog').show();
+            //    $("#dialog").dialog();
+            //});
+
+            if (document.referrer.indexOf(window.location.hostname) != -1) {
+                //alert(window.location.pathname);
+                var previousPage = document.referrer;
+                //alert(previousPage);
+                //alert(previousPage);
+                //alert(previousPage.indexOf("Subscription_Category.aspx"));
+                var currentPage = window.location.href;
+
+                if (currentPage.indexOf("PageNotFound.aspx") >= 0) {
+                    $.ajax({
+                        type: "POST",
+                        url: "/Pages/Ajax.aspx" + "/LogOutSession",
+                        data: '{}',
+                        contentType: "application/json; charset=utf-8",
+                        dataType: "json",
+                        success: function (data) {
+
+
+                        },
+                        error: function (xhr, status, error) {
+                            alert(error);
+                        }
+                    });
+
+                }
+                //alert(currentPage);
+                //alert(currentPage.indexOf("Subscription_Category.aspx"));
+
+                if ((getSessionValue != null || getSessionValue != '')
+                    //   (previousPage.indexOf("Subscription_Category.aspx") >= 0 || previousPage.indexOf("Subscription_Navigate.aspx") >= 0 || previousPage.indexOf("CN_Subscription.aspx") >= 0 || previousPage.indexOf("CN_Participant.aspx") >= 0
+                    //|| previousPage.indexOf("UnSubscription.aspx") >= 0 || previousPage.indexOf("UNTSSubscription.aspx") >= 0 || previousPage.indexOf("CCTC_Subscription.aspx") >= 0 || previousPage.indexOf("CTC_Subscription.aspx") >= 0
+                    //|| previousPage.indexOf("CI_Subscription.aspx") >= 0 || previousPage.indexOf("MonthlyStateSubscription.aspx") >= 0 || previousPage.indexOf("UNTS_Unsubscription.aspx") >= 0
+                    //|| previousPage.indexOf("ContactForm.aspx") >= 0 || previousPage.indexOf("ChangePass.aspx") >= 0 || previousPage.indexOf("Subscription.aspx") >= 0
+                    //|| previousPage.indexOf("Registration_Success.aspx") >= 0 || previousPage.indexOf("Disclaimer.aspx") >= 0
+
+
+
+
+                    &&
+
+                    (currentPage.indexOf("Subscription_Category.aspx") <= -1 && currentPage.indexOf("Subscription_Navigate.aspx") <= -1 && currentPage.indexOf("CN_Subscription.aspx") <= -1 && currentPage.indexOf("CN_Participant.aspx") <= -1
+                        && currentPage.indexOf("UnSubscription.aspx") <= -1 && currentPage.indexOf("UNTSSubscription.aspx") <= -1 && currentPage.indexOf("CCTC_Subscription.aspx") <= -1 && currentPage.indexOf("CTC_Subscription.aspx") <= -1
+                        && currentPage.indexOf("MonthlyStateSubscription.aspx") <= -1 && currentPage.indexOf("UNTS_Unsubscription.aspx") <= -1
+                        && currentPage.indexOf("ContactForm.aspx") <= -1 && currentPage.indexOf("ChangePass.aspx") <= -1 && currentPage.indexOf("Subscription.aspx") <= -1 && currentPage.indexOf("Login.aspx") <= -1
+                        && currentPage.indexOf("Registration_Success.aspx") <= -1 && currentPage.indexOf("Disclaimer.aspx") <= -1 && currentPage.indexOf("RT_Participant.aspx") <= -1
+                    )) {
+                    var culture = '_en';
+
+                    $("#btnYes").addClass("btn btn-primary");
+                    $("#btnNo").addClass("btn btn-info");
+                    $("#dialog").css('line-height', '24px')
+
+                    if (culture == "_en") {
+                        $("#dialog").show();
+						$("#dialog").removeClass("hidden");
+                        $("#btnYes").prop('value', 'Log Out');
+
+                        $("#btnNo").prop('value', 'Cancel');
+
+                        $("#dialog").prop('title', 'Automated Subscription');
+
+                        //$("#dialog").prop('background-color', '#C1D3F2');
+
+                        //$("#btnYes").value= "Log Out-I";
+                        //$("#btnNo").value="Cancel-I"
+                        Dialog('You are leaving the Automated Subscription Services. Please Log out.',
+                            function () {
+                                $.ajax({
+                                    type: "POST",
+                                    url: "/Pages/Ajax.aspx" + "/LogOutSession",
+                                    data: '{}',
+                                    contentType: "application/json; charset=utf-8",
+                                    dataType: "json",
+                                    success: function (data) {
+                                        //alert('yes');
+                                        $('#ctl00_ctl00_lblUserName').html("");
+                                },
+                                error: function (xhr, status, error) {
+                                    alert(error);
+                                }
+                            });
+                            },
+                            function () {
+
+                                history.go(-1);
+                                $(location).attr('href', previousPage);
+                            }
+
+                        );
+
+                        return true;
+                    }
+                    else {
+                        $('#dialog').show();
+						$("#dialog").removeClass("hidden");
+                        $("#btnYes").prop('value', 'Déconnecter');
+                        $("#btnNo").prop('value', 'Annuler');
+                        $("#dialog").prop('title', 'Services automatisés d\'abonnement');
+                        Dialog("Vous êtes sur le point de quitter le Service d'inscription. Veuillez vous déconnecter.",
+                            function () {
+                                $.ajax({
+                                    type: "POST",
+                                    url: "/Pages/Ajax.aspx" + "/LogOutSession",
+                                    data: '{}',
+                                    contentType: "application/json; charset=utf-8",
+                                    dataType: "json",
+                                    success: function (data) {
+                                        $('#ctl00_ctl00_lblUserName').html("");
+                                },
+                                error: function (xhr, status, error) {
+                                    alert(error);
+                                }
+                            });
+                            },
+                            function () {
+
+                                history.go(-1);
+                                $(location).attr('href', previousPage);
+                            }
+
+
+                        );
+
+
+                        //if (!confirm("You are leaving the Automated Subscription Services. Please Log out"))
+                        //{
+                        //    history.go(-1);                        
+                        //}
+                        //else
+                        //{
+                        ////    $.ajax({
+                        ////        type: "POST",
+                        ////        url: "/Pages/Ajax.aspx" + "/LogOutSession",
+                        ////        data: '{}',
+                        ////        contentType: "application/json; charset=utf-8",
+                        ////        dataType: "json",
+                        ////        success: function (data) {
+                        ////        },
+                        ////        error: function (xhr, status, error) {
+                        ////            alert(error);
+                        ////        }
+                        ////    });
+                        ////}
+                        return true;
+                    }
+
+
+                }
+
+
+                function Dialog(message, yesCallback, noCallback) {
+                    $('.title').html(message);
+                    var dialog = $('#dialog').dialog({ modal: true });
+
+                    $('#btnYes').click(function () {
+                        dialog.dialog('close');
+                        yesCallback();
+                    });
+                    $('#btnNo').click(function () {
+                        dialog.dialog('close');
+                        noCallback();
+                    });
+                }
+            }
+        }
+
+
+
+
+        $(document).ready(function () {
+
+
+
+            if ($("#ctl00_ctl00_ContentPlaceHolder1_hdnJobRunningStatus").val() == "running") {
+
+                /*$("#updating").text("The website is being updated… please wait...");
+                $("#updating").show();
+                $(".content").hide();*/
+            }
+
+
+            //Update all links in the content section with french language parameter
+            var cc = "_en";
+            if (cc == "_fr") {
+                $("div.col-sm-9.content").find("a").each(function () {
+                    var link = $(this).attr("href");
+                    if (link != null && link.indexOf("javascript") < 0 && link.indexOf(".pdf") < 0 && link.indexOf("#") < 0) { //Ignore javascript links
+
+                        link = link.replace("_en", "_fr");
+                        if (link.indexOf("_fr") < 0) {
+                            if (link.indexOf("?") < 0) {
+                                $(this).attr("href", link + "?clang=_fr");
+                            }
+                            else {
+                                $(this).attr("href", link + "&clang=_fr");
+                            }
+                        }
+                    }
+
+                });
+            }
+            //return false;
+        });
+    </script>
+</head>
+<body id="ctl00_ctl00_htmlBody">
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TLLHMXN"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    
+    <form name="aspnetForm" method="post" action="./PageNotFound.aspx" id="aspnetForm">
+<div>
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['aspnetForm'];
+if (!theForm) {
+    theForm = document.aspnetForm;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZOUTCi3S-3VKdwO4FVw0zCyr13P0OHVboEynDErNtHrtyB_bL7i1z-TFZkbgjt9B6g2&amp;t=638694539923498145" type="text/javascript"></script>
+
+
+<script src="/ScriptResource.axd?d=nnHyWnZ5bTPuYszCeiYmK60zbek0Itjq_w79Nsa5l8Dev4ETTQowYovyBE0-BEWHwmzr-NSG6elRxD8f4oyV-jw3DOserCnVRDqRRLwpT4Q7m_Pa2n3gXlzPG-fqbockiiQOaEhS6KcUCjMM94BLrywvBMEVCQ-gKt8nMGYurfo1&amp;t=b990ecd" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+if (typeof(Sys) === 'undefined') throw new Error('ASP.NET Ajax client-side framework failed to load.');
+//]]>
+</script>
+
+<script src="/ScriptResource.axd?d=geiJw278ELCE4oVrRV2zH0f4xo8YZlSmlLoe3L0tmVDFpIdd2_e1YG3lWnMsfUDdFvwaoA-daEhMOZGtXHeQGq4D_zliAD7CRN_fC4NcTgygjAJ6ieP8fVxx4lk4oBkyVoKYUiPUwdSl7TvcoAou0anpw7RJyMYAfFqlybXXtG9MzQU6y495Bb1l-pe-YVTh0&amp;t=b990ecd" type="text/javascript"></script>
+<div>
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="DABFC994" />
+	<input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="Ds4Qs8L5dkYufEZuYeKSf230W6YDMIYMLE+170575XRfOSESa0b30k4UO8O2Mtq2mvwkQ7bRc7ajiCK+BMSqVQERRiCkM0zfyQ6baNDdEO/JoAsRBRMucPYC3H0muSMI4Ow15pLmim3Wp+o0EbFyTw==" />
+</div>
+        <!-- Start of Header Section -->
+        <!-- Start of Top Bar Section -->
+        <div class="top-bar-section">
+            <div class="container p-0">
+                <div class="col-lg-12 text-right">
+                    <ul>
+                        <li><span id="ctl00_ctl00_lblEnvironment"></span></li>
+                            
+                        <li><span id="ctl00_ctl00_lblPipe"></span></li>
+                            
+
+                        
+                        <li>
+                            <span id="ctl00_ctl00_lblUserName"></span></li>
+                        <li><a href="/Pages/PageNotFound.aspx?clang=_fr" id="ctl00_ctl00_langSwitch">Fran&#231;ais</a></li>
+                        <li>|</li>
+                        <li>
+                            <a id="ctl00_ctl00_linkContactUs" href="Contact.aspx?clang=_en">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <!-- End of Top Bar Section -->
+        <!-- Start of Logo, Search & Navigation Section -->
+        <div class="container p-0">
+            <div class="col-sm-6 col-xs-6">
+                <h1>
+                    <a id="ctl00_ctl00_linkLogo" title="United Nations Treaty Collection" class="logo" href="Home.aspx?clang=_en" style="font-size:0px;">Home Page</a>
+                    
+                </h1>
+            </div>
+            <div class="col-sm-6 col-xs-6 search-section">
+                <input type="text" placeholder="Search" title="Search" id="txtSearch" />  
+                <button type="submit" value="" alt="clear" onclick="FullTextSearch()"><i class="fa fa-search"><span style="font-size:0px">Search</span></i></button>              
+               
+                <input type="hidden" name="ctl00$ctl00$hdnLanguage" id="ctl00_ctl00_hdnLanguage" value="_en" />
+            </div>
+            <div class="clearfix"></div>
+            
+
+<nav class="navbar navbar-expand-md navbar-inverse navbar-dark">
+    <div class="container-fluid">
+        <div class="navbar-header">
+            <button aria-controls="navbar" aria-expanded="false" data-bs-target="#navbar" data-bs-toggle="collapse" class="navbar-toggle collapsed" type="button"><span class="sr-only">Main Menu</span> <span class="icon-bar"></span><span class="icon-bar"></span><span class="icon-bar"></span></button>
+        </div>
+        <!-- Collect the nav links, forms, and other content for toggling -->
+        <div class="collapse navbar-collapse" id="navbar">
+            
+                    <ul class="nav navbar-nav">
+                        <li class="nav-item">
+                            <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl00_linkMenu" class="nav-link" aria-current="page" href="Home.aspx?clang=_en">
+                                <img src="../images/icon-home.png" alt="Home" title="Home">
+							</a>
+						</li>
+                
+                    <li class="nav-item dropdown">
+                        <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl01_linkMenu" aria-expanded="false" role="button" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="true" href="#">Overview <span class="fa fa-angle-down caret"></span></a>
+                        
+                                <ul class="dropdown-menu" role="menu">
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl01_rptTopSubMenu_ctl01_linkSubMenu" class="dropdown-item" href="Overview.aspx?path=overview/glossary/page1_en.xml">Glossary</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl01_rptTopSubMenu_ctl02_linkSubMenu" class="dropdown-item" href="Overview.aspx?path=overview/faq/page1_en.xml">FAQ</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl01_rptTopSubMenu_ctl03_linkSubMenu" class="dropdown-item" href="Overview.aspx?path=overview/sitemap/page1_en.xml">Sitemap</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl01_rptTopSubMenu_ctl04_linkSubMenu" class="dropdown-item" href="Contact.aspx?clang=_en">Contact Us</a>
+                                </li>
+                            
+                                </ul>
+                            
+                    </li>
+                
+                    <li class="nav-item dropdown">
+                        <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl02_linkMenu" aria-expanded="false" role="button" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="true" href="#">Depositary <span class="fa fa-angle-down caret"></span></a>
+                        
+                                <ul class="dropdown-menu" role="menu">
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl02_rptTopSubMenu_ctl01_linkSubMenu" class="dropdown-item" href="ParticipationStatus.aspx?clang=_en">Status of Treaties</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl02_rptTopSubMenu_ctl02_linkSubMenu" class="dropdown-item" href="CNs.aspx?cnTab=tab2&amp;clang=_en">Depositary Notifications</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl02_rptTopSubMenu_ctl03_linkSubMenu" class="dropdown-item" href="CTCs.aspx?clang=_en">Certified True Copies</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl02_rptTopSubMenu_ctl04_linkSubMenu" class="dropdown-item" href="PhotoList.aspx?clang=_en">Photos of Treaty Ceremonies</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl02_rptTopSubMenu_ctl05_linkSubMenu" class="dropdown-item" href="Content.aspx?path=Publication/ModelInstruments/Page1_en.xml">Model Instruments</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl02_rptTopSubMenu_ctl06_linkSubMenu" class="dropdown-item" href="Content.aspx?path=DB/titles/page1_en.xml">Titles of Treaties</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl02_rptTopSubMenu_ctl07_linkSubMenu" class="dropdown-item" href="LON.aspx?clang=_en">League of Nations Treaties</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl02_rptTopSubMenu_ctl08_linkSubMenu" class="dropdown-item" href="Content.aspx?path=Publication/MTDSG/Volume_en.xml">Status of treaties (1959-2009)</a>
+                                </li>
+                            
+                                </ul>
+                            
+                    </li>
+                
+                    <li class="nav-item dropdown">
+                        <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl03_linkMenu" aria-expanded="false" role="button" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="true" href="#">Registration & Publication <span class="fa fa-angle-down caret"></span></a>
+                        
+                                <ul class="dropdown-menu" role="menu">
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl03_rptTopSubMenu_ctl01_linkSubMenu" class="dropdown-item" href="AdvanceSearch.aspx?tab=UNTS&amp;clang=_en">UN Treaty Series</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl03_rptTopSubMenu_ctl02_linkSubMenu" class="dropdown-item" href="MSDatabase.aspx?clang=_en">Monthly Statements</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl03_rptTopSubMenu_ctl03_linkSubMenu" class="dropdown-item" href="CumulativeIndexes.aspx?clang=_en">Cumulative Index</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl03_rptTopSubMenu_ctl04_linkSubMenu" class="dropdown-item" href="LONOnline.aspx?clang=_en">League of Nations Treaty Series</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl03_rptTopSubMenu_ctl05_linkSubMenu" class="dropdown-item" href="https://treaties.un.org/doc/source/checklist-E.pdf" target="_blank">Registration Checklist</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl03_rptTopSubMenu_ctl06_linkSubMenu" class="dropdown-item" href="../doc/source/PublicationChecklist-E.pdf" target="_blank">Publication Checklist</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl03_rptTopSubMenu_ctl07_linkSubMenu" class="dropdown-item" href="RegistrationPublication.aspx?path=overview/limitedPubPolicy/page1_en.xml">Limited Publication Policy</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl03_rptTopSubMenu_ctl08_linkSubMenu" class="dropdown-item" href="https://treaties.un.org/doc/source/guidelines.pdf" target="_blank">Technical Guidelines</a>
+                                </li>
+                            
+                                </ul>
+                            
+                    </li>
+                
+                    <li class="nav-item dropdown">
+                        <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl04_linkMenu" aria-expanded="false" role="button" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="true" href="#">Resources <span class="fa fa-angle-down caret"></span></a>
+                        
+                                <ul class="dropdown-menu" role="menu">
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl04_rptTopSubMenu_ctl01_linkSubMenu" class="dropdown-item" href="Resource.aspx?path=Publication/TH/Page1_en.xml">Treaty Handbook</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl04_rptTopSubMenu_ctl02_linkSubMenu" class="dropdown-item" href="Resource.aspx?path=Publication/FC/Page1_en.xml">Final Clauses Handbook</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl04_rptTopSubMenu_ctl03_linkSubMenu" class="dropdown-item" href="Resource.aspx?path=Publication/SoP/Page1_en.xml">Summary of Practice</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl04_rptTopSubMenu_ctl04_linkSubMenu" class="dropdown-item" href="Resource.aspx?path=Publication/GA/Page1_en.xml">General Assembly Resolutions</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl04_rptTopSubMenu_ctl05_linkSubMenu" class="dropdown-item" href="Resource.aspx?path=Publication/NV/Page1_en.xml">Notes verbales</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl04_rptTopSubMenu_ctl06_linkSubMenu" class="dropdown-item" href="Resource.aspx?path=Publication/Regulation/Page1_en.xml">Regulations</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl04_rptTopSubMenu_ctl07_linkSubMenu" class="dropdown-item" href="Resource.aspx?path=Publication/SGBulletin/Page1_en.xml">Secretary-General Bulletin</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl04_rptTopSubMenu_ctl08_linkSubMenu" class="dropdown-item" href="Resource.aspx?path=Publication/ModelInstruments/Page1_en.xml">Model Instruments</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl04_rptTopSubMenu_ctl09_linkSubMenu" class="dropdown-item" href="../doc/source/ModelCertifyingStatement.pdf" target="_blank">Model Certifying Statement</a>
+                                </li>
+                            
+                                </ul>
+                            
+                    </li>
+                
+                    <li class="nav-item dropdown">
+                        <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl05_linkMenu" aria-expanded="false" role="button" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="true" href="#">Training <span class="fa fa-angle-down caret"></span></a>
+                        
+                                <ul class="dropdown-menu" role="menu">
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl05_rptTopSubMenu_ctl01_linkSubMenu" class="dropdown-item" href="Training.aspx?path=Training/trainingNY/Page1_en.xml">UN Headquarters</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl05_rptTopSubMenu_ctl02_linkSubMenu" class="dropdown-item" href="Training.aspx?path=Training/trainingRegional/Page1_en.xml">Regional</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl05_rptTopSubMenu_ctl03_linkSubMenu" class="dropdown-item" href="Training.aspx?path=Training/LTAssist/Page1_en.xml">Legal Technical Assistance</a>
+                                </li>
+                            
+                                </ul>
+                            
+                    </li>
+                
+                    <li class="nav-item dropdown">
+                        <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl06_linkMenu" aria-expanded="false" role="button" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="true" href="#">Treaty Events <span class="fa fa-angle-down caret"></span></a>
+                        
+                                <ul class="dropdown-menu" role="menu">
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl06_rptTopSubMenu_ctl01_linkSubMenu" class="dropdown-item" href="TreatyEvents.aspx?path=Treaty/Focus/Page1_en.xml">Current Event</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl06_rptTopSubMenu_ctl02_linkSubMenu" class="dropdown-item" href="TreatyEvents.aspx?path=Treaty/PastTreaty/Page1_en.xml">Past Events</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl06_rptTopSubMenu_ctl03_linkSubMenu" class="dropdown-item" href="TreatyEvents.aspx?path=Treaty/SpecialTreaty/Page1_en.xml">Special Events</a>
+                                </li>
+                            
+                                </ul>
+                            
+                    </li>
+                
+                    </ul>
+                
+        </div>
+        <!-- /.navbar-collapse -->
+    </div>
+</nav>
+
+
+
+        </div>
+        <!-- End of Logo, Search & Navigation Section -->
+        <!-- End of Header Section -->
+        <div class="clearfix"></div>
+        <div>
+            <script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('ctl00$ctl00$ScriptManager1', 'aspnetForm', [], [], [], 90, 'ctl00$ctl00');
+//]]>
+</script>
+
+            <div id="ctl00_ctl00_UpdtProgress" style="display:none;">
+	
+                    <div style="position: fixed; text-align: center; height: 100%; width: 100%; top: 0; right: 0; left: 0; z-index: 9999999; background-color: #ccc; opacity: 0.5; filter: alpha(opacity=50);">
+                        <image  src="../Images/ajax-loader (2).gif" alt="Image Loading.." style="padding: 10px; position: fixed; top: 45%; left: 50%;" />
+                    </div>
+                
+</div>
+            
+    <!-- Start of Contentarea Section -->
+    
+    <div id="dialog" title="Automated Subscription" class="hidden">
+        <div class='title'>
+
+        </div>
+        <br />
+         <input  type='button' value='Log Out' id='btnYes' />
+         <input type='button' value='Cancel' id='btnNo' />
+    </div>
+
+   
+
+    <div class="container contentarea menu-section">
+        <!-- Start of Left Menu Section -->
+        <div class="col-sm-3 left-menu">
+            <div class="left-menu-section">
+                
+
+<h2><span id="ctl00_ctl00_ContentPlaceHolder1_LeftMenu_spnHeader"></span></h2>
+
+
+            </div>
+        </div>
+        <!-- End of Left Menu Section -->
+        <!-- Start of Right Menu Section -->
+        <div class="col-sm-9 content">
+            
+            
+    <table cellspacing="0" cellpadding="0" border="0" align="center" width="100%">
+        <tr>
+            <td valign="top" align="center">
+                <img src="../images/warning.gif" style="margin-top: 150px;" />
+                <p id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_titlemsg" style="font-size: 24px; color: #4c8cd8; line-height: 20px;">Page not found</p>
+                <p id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_msgTag" style="font-size: 14px; line-height: 30px; padding-left: 15px; padding-right: 15px; text-align:justify">The page you were looking for doesn't exist. You may have mistyped the address or the page may have moved. Please click <a href="Home.aspx">here</a> to return to the Home page.</p>
+            </td>
+        </tr>
+    </table>
+ 
+
+        </div>
+        <div style="color: Red;" id="updating">
+
+        </div>
+        <!-- End of Right Menu Section -->
+    </div>
+    <!-- End of Contentarea Section -->
+    <input type="hidden" name="ctl00$ctl00$ContentPlaceHolder1$hdnJobRunningStatus" id="ctl00_ctl00_ContentPlaceHolder1_hdnJobRunningStatus" />
+    <input id="sessionInput" type="hidden" value='' />
+
+        </div>
+        <!-- Start of Footer Section -->
+        <div id="ctl00_ctl00_Footer_div_tout">
+<div class="footer-section">
+<div class="container">
+<div class="col-sm-4">
+<h4>ABOUT</h4>
+
+<ul>
+	<li><a href="https://www.un.org/ola/en/content/div-treaty" target="_blank">Treaty Section</a></li>
+	<li class="text-nowrap"><a href="https://www.un.org/ola/" target="_blank">Office of Legal Affairs</a></li>
+</ul>
+</div>
+
+<div class="col-sm-5">
+<h4>QUICK LINKS</h4>
+
+<ul>
+	<li><a href="../Pages/Login.aspx?lang=_en">Automated Subscription Services</a></li>
+	<li><a href="../Pages/Resource.aspx?path=Publication/TH/Page1_en.xml">Treaty Handbook</a></li>
+	<li><a href="../Pages/Resource.aspx?path=Publication/FC/Page1_en.xml">Final Clauses Handbook</a></li>
+	<li><a href="../Pages/Resource.aspx?path=Publication/SoP/Page1_en.xml">Summary of Practice</a></li>
+</ul>
+</div>
+
+<div class="col-sm-3">
+<h4>HELP</h4>
+
+<ul>
+	<li><a href="../Pages/Overview.aspx?path=overview/faq/page1_en.xml">FAQ</a></li>
+	<li><a href="../doc/source/guide_en.pdf" target="_blank">Website User Guide</a></li>
+	<li><a href="../Pages/Overview.aspx?path=overview/sitemap/page1_en.xml">Sitemap</a></li>
+</ul>
+</div>
+
+<div class="col-sm-12 footer-links">
+<ul>
+	<li><a href="https://www.un.org/en/about-us/copyright" target="_blank">COPYRIGHT</a></li>
+	<li>|</li>
+	<li><a href="https://www.un.org/en/about-us/fraud-alert" target="_blank">FRAUD ALERT</a></li>
+	<li>|</li>
+	<li><a href="https://www.un.org/en/about-us/privacy-notice" target="_blank">PRIVACY NOTICE</a></li>
+	<li>|</li>
+	<li><a href="https://www.un.org/en/about-us/terms-of-use" target="_blank">TERMS OF USE</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+        <!-- End of Footer Section -->
+    
+
+<script type="text/javascript">
+//<![CDATA[
+Sys.Application.add_init(function() {
+    $create(Sys.UI._UpdateProgress, {"associatedUpdatePanelId":null,"displayAfter":1,"dynamicLayout":true}, null, null, $get("ctl00_ctl00_UpdtProgress"));
+});
+//]]>
+</script>
+</form>
+    <script type="text/javascript">     
+        $(document).ready(function () {            
+            var hdnLangSearch = $("#ctl00_ctl00_hdnLanguage").val();
+            if (hdnLangSearch == '_en')
+            {
+                $('#txtSearch').removeAttr('value');
+                $('txtSearch').attr('placeholder', 'Search');
+            }
+            else
+            {
+                $('#txtSearch').removeAttr('value');
+                $('#txtSearch').attr('placeholder', 'Recherche');
+            }
+            
+            //if ($(window).width() > 767)
+            {
+                //Open navbar menu items on hover
+                $(".nav li.nav-item.dropdown")
+                    .on("mouseenter",
+                        function () {
+                            $('.dropdown-menu', this).stop(true, true).fadeIn("fast");
+                            $('span', this).toggleClass("fa-angle-down fa-angle-up");
+                            $(this).addClass('open');
+                        }).on("mouseleave",
+                            function () {
+                                $('.dropdown-menu', this).stop(true, true).fadeOut("fast");
+                                $('span', this).toggleClass("fa-angle-down fa-angle-up");
+                                $(this).removeClass('open');
+                                $(this).children("a").removeClass("show");
+                                $(this).children("ul").removeClass("show");
+                        });
+
+                //IR - 20230621 - Bootstrap's default behaviour is to require a click to open and close dropdown (https://markdotto.com/2012/02/27/bootstrap-explained-dropdowns/); the code above has been adjusted to deal with that, no longer needing the code below for "click" event (it was throwing errors anyway)
+                /*
+                $('.nav li.nav-item.dropdown').on('click', function (event) {
+                    $(this).parent().siblings().removeClass('open');
+                    $(this).parent().siblings().children("ul").removeClass('show');
+                    $(this).parent().toggleClass('open');
+                    if ($(this).parent().hasClass("open")) {
+                        $(this).siblings().css("display", "none");
+                        $(this).parent().context.firstElementChild.className = 'fa caret fa-angle-down';
+                        //alert($(this).parent().context.firstElementChild.className);
+                    }
+                    else
+                    {
+                        $(this).siblings().css("display", "block");
+                        $(this).parent().context.firstElementChild.className = 'fa caret fa-angle-up';
+                        //alert($(this).parent().context.firstElementChild.className);
+                    }
+                    //alert($(this).parent().context.firstElementChild);
+                });
+                */
+            }
+            //if ($(window).width() < 767)
+            //{
+            //    alert("test");
+            //    //setTimeout(function () {
+            //    //    $("#ctl00_TopMenu_rptTopMenu_ctl01_linkMenu").attr('href', '#');
+            //    //}, 0);
+            //    //$("a[id$='linkMenu']").attr('href', '#');
+            //    $(".test12").attr('href', '#');
+            //}
+            //else
+            //{
+            //    //alert($("a[id$='linkMenu'].dropdown-toggle"));
+            //    $("a[id$='linkMenu'].dropdown-toggle").removeAttr('href');
+            //    $("a[id$='linkMenu'].dropdown-toggle").click(
+            //          function () {
+            //              alert('1st');
+            //              $('.dropdown-menu', this).stop(true, true).fadeIn("fast");
+            //              $(this).addClass('open');
+            //              $('span', this).toggleClass("fa-angle-down fa-angle-up");
+            //          },
+            //          function () {
+            //              alert('2nd');
+            //              $('.dropdown-menu', this).stop(true, true).fadeOut("fast");
+            //              $(this).removeClass('open');
+            //              $(this).find("ul").show();
+            //              $('span', this).toggleClass("fa-angle-down fa-angle-up");
+            //              //return true;
+            //          });
+            //}
+        });
+
+        //        //alert("1")
+                //$("[id$='linkMenu']").off('click');
+                //$("[id$='linkMenu']").attr("disabled", "disabled");
+                //alert("2");
+                //$(".dropdown").click(
+                //      function () {
+                //          alert("2");
+                //          $('.dropdown-menu', this).stop(true, true).fadeIn("fast");
+                //          $(this).addClass('open');
+                //          $('span', this).toggleClass("fa-angle-down fa-angle-up");
+                //      },
+                //      function () {
+                //          $('.dropdown-menu', this).stop(true, true).fadeOut("fast");
+                //          $(this).removeClass('open');
+                //          $('span', this).toggleClass("fa-angle-down fa-angle-up");
+                //      });
+                //alert("Mobile");
+                //alert($("[id$='linkMenu']").attr('href'));
+                //$("[id$='linkMenu']").removeAttr('href');
+                //alert("Mobile");
+                //alert($(".dropdown-toggle").attr('href'));
+                //$(".dropdown-toggle").removeAttr("href");
+                //$("element[id$='txtTitle']")
+                //$("[id$='txtTitle']")
+                //$('#disableanchor').attr("disabled", "disabled");
+                //$("#anchorid").off('click');
+
+           
+            //else
+            //{
+            //    alert("Mobile")
+            //    $("#ctl00_ctl00_TopMenu_rptTopMenu_ctl02_linkMenu".removeAttr("href"));
+            //}
+                //$("a").removeAttr("href");
+
+
+            //}
+            //else
+            //{
+               
+            
+
+            
+           
+        
+
+        function FullTextSearch() {
+            //alert("start");
+            var txtValue = $("#txtSearch").val();
+            var hdnLang = $("#ctl00_ctl00_hdnLanguage").val();
+            if (hdnLang.indexOf("_") == 0) {
+                hdnLang = hdnLang.replace("_", "");
+            }
+
+            if ((txtValue != null && txtValue != '')) {
+                //var urlen = escape('url:("treaties.un.org")');
+                //var finalUrl = "http://search.un.org/?" + "query=" + encodeURI(txtValue) + "&fq=" + urlen + "&tpl=un" + "&lang=" + encodeURI(hdnLang);
+                //window.open(finalUrl);                
+                var urlen = escape('url:("treaties.un.org")');
+                //URL as provided by Unite Search via email on 2023-05-25
+                var finalUrl = "https://search.un.org/search?collection=un&currentPageNumber=1&fq=" + urlen + "&q=" + txtValue + "&row=10&sort=relevance&start=1"
+                /*
+                var finalUrl = "http://search.un.org/?" + "query=" + txtValue + "&fq=" + urlen 
+                    finalUrl = finalUrl + "&LtpaToken=b7mLRVDEmWbZCPwMSHW9UChjrzv8xDjUoxbAIsCiIW+KpsZF1El04LWr4AvkuVg5f+zPWPYYd+YKsmqdpwn5V%2F0KDzqotLfvHnLqLlRDfwDsNkMTMRJrh51m%2FyOFCoxOFbAxd6dUE3a2GncAvRAvJ1tzA7jG2rFEuX1DAv+h2XVaMoRhOKr3he0Q27bsrz30Of8eWiqSC1Niz5uKRhygWex9ZGk1Jsa1xyCTi5S6oVzE14F5%2FFhI6wHMa4XSiGtiElp3pqUAw%2F879nwnIET8W6d5nbamnWud6lTAXv2cVjHROynmWk08K8MgzZj1UFiq+Rs57mR3tEfQcQWTSjBzZw%3D%3D"
+                    finalUrl = finalUrl + "&lang=" + encodeURI(hdnLang) + "&tpl=custom" + "&page=1";
+                */
+                window.open(finalUrl);
+                //alert("end");
+                //document.write(finalUrl);
+
+
+
+            }
+        }
+    </script>
+</body>
+</html>
