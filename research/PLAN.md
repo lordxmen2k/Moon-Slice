@@ -102,9 +102,9 @@ treaty texts.
 
 | # | Figure | The metric | Source |
 |---|---|---|---|
-| F1 | The three lists | Signatory counts by region; the 12 Accords signatories that are also Moon Agreement parties; the three irreconcilable ILRS counts | State Dept; NASA; UNOOSA status table, 1 Jan 2026; SWF, 17 Jul 2026; CNSA, Apr 2025; Roscosmos, 1 Apr 2026 |
+| F1 | The three lists | Signatory counts by region; the 12 Accords signatories that are also Moon Agreement parties; the three irreconcilable ILRS counts. **Rendered as two panels** (F1a the regional bar, F1b the four lists side by side), so the book carries eleven figures rather than ten. | State Dept; NASA; UNOOSA status table, 1 Jan 2026; SWF, 17 Jul 2026; CNSA, Apr 2025; Roscosmos, 1 Apr 2026 |
 | F2 | Where the $8.5 billion is | CLPS ceiling $2.6B to 2028; HLS SpaceX $2.9B, Blue Origin $3.4B; NASA Moon Base $20B/7yr; $6B CLPS over a decade; up to 30 automated landings from 2027 | NASA "Ignition", 24 Mar 2026; market report, 6 Nov 2026 (labelled a forecast) |
-| F3 | The anchor customer is the market | Artemis III no landing (27 Feb 2026 restructure); Artemis IV first landing early 2028; Gateway items $2.9B → $5.9B; HALO stopped Apr 2026 | NASA; NASA OIG memo, 24 Jun 2026 |
+| F3 | The anchor customer is the market | Artemis III no landing (27 Feb 2026 restructure); Artemis IV first landing early 2028; four Artemis systems $2.8B → $5.9B; HALO stopped Apr 2026 | NASA; NASA OIG memo, 24 Jun 2026 |
 | F4 | The helium-3 market | Binding orders ≈$500M by Sept 2026; Bluefors 10,000 L/yr 2028–2037 at >$300M; 3 litres to the US DOE; Maybell Quantum; TAE (Black Moon) | Belfer Center, 23 Oct 2026; Interlune; DOE |
 | F5 | The instruments and the proceeds | What each of the four instruments says about the division of benefits, side by side | OST; Moon Agreement Art. 11; Benefits Declaration; Accords §10 |
 | F6 | The working group's clock | 2021 establishment → Apr 2026 consolidated summary → Jul 2026 draft → 2027 workplan end | A/AC.105/C.2/2026/CRP.10; COPUOS consolidated draft, Jul 2026 |
@@ -192,7 +192,51 @@ first allocates fairly or unfairly for as long as the allocation lasts.
   contribution has to be the demand arithmetic and the mechanism, not the
   moral case.
 
-## 8. Open items for the owner
+## 8. Revision log — after the primary-source pass (1 December 2026)
+
+The plan was written on the basis of secondary reporting. The primary
+documents changed four things in it. Each is recorded here so that the
+change is traceable rather than absorbed.
+
+**R1 — The NASA OIG aggregate is $2.8 billion, not $2.9 billion.** The
+memorandum's own sentence gives the four cancelled Artemis systems as going
+"from nearly $2.8 billion to $5.9 billion". The $2.9 billion that circulates
+is Boeing's March 2026 estimate for the Exploration Upper Stage alone. The
+book now distinguishes them, in the chapter, in Table 2.3 and in the caption
+of Figure 2.1.
+
+**R2 — The Accords–Moon Agreement overlap is 12, not 13.** The seventeen
+parties are Armenia, Australia, Austria, Belgium, Chile, Kazakhstan,
+Kuwait, Lebanon, Mexico, Morocco, the Netherlands, Pakistan, Peru, the
+Philippines, Türkiye, Uruguay and Venezuela. Twelve are Accords signatories;
+the five that are not are Kazakhstan, Kuwait, Lebanon, Pakistan and
+Venezuela. Senegal, Serbia and Thailand belong to the Accords and the ILRS,
+not to the Accords and the Moon Agreement.
+
+**R3 — The ITU proposal was renumbered before the conference met.** It was
+filed as CHN/RUS/86/1 by China and Russia on 19 October 2026, de-posted, and
+re-posted as contribution 102 with Brazil added as a co-sponsor. It is now
+indexed B/CHN/RUS/102/1. Chapter 12 reports the sequence as the Union's own
+document list records it.
+
+**R4 — One more figure, and one fewer number in it.** The plan listed the
+SpaceX Human Landing System award at $2.9 billion. NASA's original 16 April
+2021 release could not be retrieved in original form, so that figure is not
+printed. The money figure carries the Blue Origin award, which was verified
+from NASA's release 23-056 of 19 May 2023.
+
+**R5 — The plan's forward-looking chapter survived contact with the
+primary texts, but its third candidate mechanism changed.** The fund route
+is now presented as Article 11 revived, with the obstacle stated as
+arithmetic rather than idealism: the three states that will do the
+extracting are not parties to the treaty that provides for the fund. The
+services route is presented as what is actually operating, with the ceiling
+stated plainly: it pays wages rather than shares, and it can be withdrawn
+by the procuring state. The technical route is presented as the one with a
+demonstrated record, with the limit stated plainly: it has jurisdiction
+over the radio layer and not over sites or revenue.
+
+## 9. Open items for the owner
 
 - The title and subtitle (above), if they want a different one.
 - Whether the book should carry a policy appendix addressed to the COPUOS
