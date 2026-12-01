@@ -1,0 +1,25 @@
+{
+  "pool": [
+    "retro sci-fi pulp",
+    "minimalist geometric",
+    "vaporwave",
+    "blueprint / technical drawing",
+    "watercolour",
+    "art deco",
+    "cyberpunk neon",
+    "vintage NASA poster",
+    "Swiss / International style",
+    "paper-cut layers",
+    "holographic gradient",
+    "woodcut / linocut",
+    "isometric 3D",
+    "ink and line art"
+  ],
+  "draws": [
+    {
+      "seed": 14698482675561643644,
+      "style": "minimalist geometric",
+      "reason": "first draw"
+    }
+  ]
+}
